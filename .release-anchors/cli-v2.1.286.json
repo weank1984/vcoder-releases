@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "product": "vcoder-cli-release-anchor",
+  "tag": "cli-v2.1.286",
+  "version": "2.1.286",
+  "sourceCommit": "e4f2ef34853673ffb8a846fc98991a4dfa375394",
+  "manifestSha256": "d30dc6e6c60c256c96329304835b296941e054f89af1f497efaa979460334a76"
+}
